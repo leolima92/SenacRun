@@ -2,6 +2,10 @@
 
 Jogo 3D feito na Unity 6 (URP): um aluno sai da Estação Jurubatuba e precisa atravessar a avenida, a Marginal, passar pelo mercado e chegar ao Senac sem ser atropelado.
 
+## Download do jogo (Windows)
+Build pronta para jogar: [pasta no Google Drive](https://drive.google.com/drive/folders/1wJwlbRRKZ-GzrRyMyR_F6DcXYtXWNmKm)
+Baixe a pasta inteira (o `.exe` precisa da pasta `_Data` e das DLLs ao lado) e execute o `.exe`.
+
 ## Controles
 - **WASD / setas**: andar
 - **R**: reiniciar
